@@ -1,0 +1,24 @@
+class Solution {
+    public int vowelStrings(String[] words, int left, int right) {
+        int ans=0;
+        for(int i=left;i<=right;i++){
+           //if (justic(words[i].charAt(0))==1 && justic(words[i].charAt(words[i].length()-1))==1)
+           //ans++;
+           if (vie.indexOf(words[i].charAt(0))!=-1&&vie.indexOf(words[i].charAt(words[i].length()-1))!=-1)
+            {ans++;}
+           
+        }return ans ;
+    }
+    private static final String vie ="aeiou";
+    int justic (char c){
+         switch(c){
+                case 'a':
+                case 'e':
+                case 'i':
+                case 'o':
+                case 'u':
+                return 1;
+                default:return 0;
+            }
+    }
+}
